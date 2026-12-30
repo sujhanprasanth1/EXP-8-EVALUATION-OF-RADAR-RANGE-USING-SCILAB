@@ -24,10 +24,12 @@ range at which a radar can detect a target.
 8. Display the Output: Display the maximum radar detection range in metres or kilometres.
 
 9. Verify the Result: Analyse the output and study the effect of different radar parameters on the maximum detection range.
-# TABULATION 
 
 # MODEL GRAPH 
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/6ec1755f-c713-474e-b733-9b7e6d98466c" />
 
-# CALCULATION 
+# CALCULATION with TABULATION
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/796fd620-d1f0-4cb9-aa2f-053a1d2ccda5" />
 
 # RESULT
+Thus, the RADAR was simulated successfully.
